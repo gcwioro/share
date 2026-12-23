@@ -1,2 +1,4 @@
+96619bd0501693c0bc671f57092167b0 *elevenlabs-helmut-x50-teil.tar.gz
+53014197	elevenlabs-helmut-x50-teil.tar.gz
 e139bb5957842bb950a1af841be95a99 *lang.tar.gz
 17077452	lang.tar.gz

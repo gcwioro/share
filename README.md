@@ -11,8 +11,9 @@ Gebaut werden die Pakete im Repo `voicepacks_dreame` (lokal `H:\projects\voicepa
 | Datei | Paket | Stand | MD5 | Bytes |
 |---|---|---|---|---|
 | `lang.tar.gz` | `thorsten-hoch-deutsch.csvde_DE-thorsten-high` (Thorsten/Piper + XTTS, 193 Clips) | 2026-03-10 | `e139bb5957842bb950a1af841be95a99` | 17077452 |
+| `elevenlabs-helmut-x50-teil.tar.gz` | `elevenlabs-helmut` mit X50-Ergänzung, 615 Clips (19 X50-Ansagen fehlen noch) | 2026-12-23 | `96619bd0501693c0bc671f57092167b0` | 53014197 |
 
-Die ElevenLabs-Pakete (`elevenlabs-paula-v3`, `elevenlabs-helmut`) sind noch nicht hochgeladen.
+`elevenlabs-paula-v3` ist noch nicht hochgeladen. Für ein Paket unter eigenem Namen steht dessen Dateiname in der URL statt `lang.tar.gz`.
 
 ## Neues Paket ausrollen
 
